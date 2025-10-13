@@ -93,3 +93,27 @@ function ex10(){
         document.writeln("El país pertanya a Mordor.")
     }
 }
+function ex11(){
+    var nota = parseFloat(prompt("Quina és la teva nota?"))
+    if(nota == 0 || nota == 1 || nota == 2 || nota == 3 || nota == 4){
+        document.writeln("Has suspès :(.")
+    }else if(nota == 5 || nota == 6){
+        document.writeln("Bé")
+    }else if(nota == 7 || nota == 8){
+        document.writeln("Notable")
+    }else if(nota == 9 || nota == 10){
+        document.writeln("Exel·lent")
+    }else{
+        document.writeln("Nota no vàlida.")
+    }
+}
+function ex12(){
+    var numero = parseFloat(prompt("Posa el teu nombre."))
+    if(numero >= 100 && (numero%2) = 0){
+        document.writeln("Aquest nombre és més gran que 100 i és divisible entre 2")
+    }else if(numero <= 100 && (numero%3) = 0){
+        document.writeln("Aquest número és més petit que 100 i és divisible entre 3")
+    }else{
+        document.writeln("Aquest nombre no compleix amb cap condició.")
+    }
+}
